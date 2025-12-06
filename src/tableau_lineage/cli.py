@@ -14,6 +14,7 @@ from tableau_lineage import __version__
 from tableau_lineage.parser import FlowParser
 from tableau_lineage.lineage import LineageBuilder
 from tableau_lineage.dbt import DbtTranslator
+from tableau_lineage.server import TableauGraphQLClient
 
 # Set up rich console
 console = Console()
@@ -249,6 +250,235 @@ def validate(flow_file: str):
 
     except Exception as e:
         console.print(f"[red]✗ Validation failed:[/red] {e}")
+        sys.exit(1)
+
+
+@cli.group()
+def server():
+    """Tableau Server integration commands."""
+    pass
+
+
+@server.command("list-flows")
+@click.option("--server", "-s", required=True, help="Tableau Server URL")
+@click.option("--username", "-u", help="Username (or set TABLEAU_USERNAME env var)")
+@click.option("--password", "-p", help="Password (or set TABLEAU_PASSWORD env var)")
+@click.option("--token-name", help="Personal access token name")
+@click.option("--token-value", help="Personal access token value")
+@click.option("--site", default="", help="Site ID (default site if not specified)")
+@click.option("--limit", "-l", default=50, help="Maximum number of flows to return")
+@click.option("--output", "-o", type=click.Path(), help="Output file for results")
+def list_flows(
+    server: str,
+    username: str,
+    password: str,
+    token_name: str,
+    token_value: str,
+    site: str,
+    limit: int,
+    output: str,
+):
+    """List Tableau Prep flows from server."""
+    import os
+    import getpass
+
+    # Get credentials
+    if not token_name and not username:
+        username = os.getenv("TABLEAU_USERNAME") or input("Username: ")
+    if not token_name and not password:
+        password = os.getenv("TABLEAU_PASSWORD") or getpass.getpass("Password: ")
+
+    console.print(f"Connecting to: {server}")
+
+    try:
+        client = TableauGraphQLClient(
+            server_url=server,
+            username=username,
+            password=password,
+            token_name=token_name,
+            token_value=token_value,
+            site_id=site,
+            verify_ssl=False,
+        )
+
+        if not client.sign_in():
+            console.print("[red]✗ Authentication failed[/red]")
+            sys.exit(1)
+
+        console.print("[green]✓ Connected to Tableau Server[/green]")
+
+        # Get flows
+        with Progress(console=console) as progress:
+            task = progress.add_task("Fetching flows...", total=None)
+            flows = client.get_prep_flows(limit=limit)
+            progress.update(task, completed=True)
+
+        console.print(f"\n[green]✓ Found {len(flows)} Tableau Prep flows[/green]\n")
+
+        # Display flows
+        for i, flow in enumerate(flows, 1):
+            console.print(f"{i}. [bold]{flow.get('name')}[/bold]")
+            console.print(f"   LUID: {flow.get('luid')}")
+            console.print(f"   Project: {flow.get('projectName', 'N/A')}")
+            console.print(f"   Owner: {flow.get('owner', {}).get('username', 'N/A')}")
+            console.print(f"   Updated: {flow.get('updatedAt', 'N/A')}\n")
+
+        # Save to file
+        if output:
+            output_path = Path(output)
+            output_path.write_text(json.dumps(flows, indent=2))
+            console.print(f"[green]✓ Results saved to {output}[/green]")
+
+        client.sign_out()
+
+    except Exception as e:
+        console.print(f"[red]✗ Error:[/red] {e}")
+        sys.exit(1)
+
+
+@server.command("download-flow")
+@click.option("--server", "-s", required=True, help="Tableau Server URL")
+@click.option("--username", "-u", help="Username")
+@click.option("--password", "-p", help="Password")
+@click.option("--token-name", help="Personal access token name")
+@click.option("--token-value", help="Personal access token value")
+@click.option("--site", default="", help="Site ID")
+@click.option("--flow-luid", "-f", required=True, help="Flow LUID to download")
+@click.option(
+    "--output", "-o", type=click.Path(), required=True, help="Output file path"
+)
+def download_flow(
+    server: str,
+    username: str,
+    password: str,
+    token_name: str,
+    token_value: str,
+    site: str,
+    flow_luid: str,
+    output: str,
+):
+    """Download a Tableau Prep flow file from server."""
+    import os
+    import getpass
+
+    if not token_name and not username:
+        username = os.getenv("TABLEAU_USERNAME") or input("Username: ")
+    if not token_name and not password:
+        password = os.getenv("TABLEAU_PASSWORD") or getpass.getpass("Password: ")
+
+    console.print(f"Downloading flow {flow_luid} from {server}")
+
+    try:
+        client = TableauGraphQLClient(
+            server_url=server,
+            username=username,
+            password=password,
+            token_name=token_name,
+            token_value=token_value,
+            site_id=site,
+            verify_ssl=False,
+        )
+
+        if not client.sign_in():
+            console.print("[red]✗ Authentication failed[/red]")
+            sys.exit(1)
+
+        # Download flow
+        with Progress(console=console) as progress:
+            task = progress.add_task("Downloading flow...", total=None)
+            content = client.get_flow_file_content(flow_luid)
+            progress.update(task, completed=True)
+
+        if content:
+            output_path = Path(output)
+            output_path.write_bytes(content)
+            console.print(f"[green]✓ Flow saved to {output}[/green]")
+        else:
+            console.print("[red]✗ Failed to download flow[/red]")
+            sys.exit(1)
+
+        client.sign_out()
+
+    except Exception as e:
+        console.print(f"[red]✗ Error:[/red] {e}")
+        sys.exit(1)
+
+
+@server.command("get-lineage")
+@click.option("--server", "-s", required=True, help="Tableau Server URL")
+@click.option("--username", "-u", help="Username")
+@click.option("--password", "-p", help="Password")
+@click.option("--token-name", help="Personal access token name")
+@click.option("--token-value", help="Personal access token value")
+@click.option("--site", default="", help="Site ID")
+@click.option("--flow-luid", "-f", required=True, help="Flow LUID")
+@click.option(
+    "--output", "-o", type=click.Path(), required=True, help="Output file for lineage"
+)
+def get_lineage(
+    server: str,
+    username: str,
+    password: str,
+    token_name: str,
+    token_value: str,
+    site: str,
+    flow_luid: str,
+    output: str,
+):
+    """Get lineage for a Tableau Prep flow from server."""
+    import os
+    import getpass
+
+    if not token_name and not username:
+        username = os.getenv("TABLEAU_USERNAME") or input("Username: ")
+    if not token_name and not password:
+        password = os.getenv("TABLEAU_PASSWORD") or getpass.getpass("Password: ")
+
+    console.print(f"Fetching lineage for flow {flow_luid}")
+
+    try:
+        client = TableauGraphQLClient(
+            server_url=server,
+            username=username,
+            password=password,
+            token_name=token_name,
+            token_value=token_value,
+            site_id=site,
+            verify_ssl=False,
+        )
+
+        if not client.sign_in():
+            console.print("[red]✗ Authentication failed[/red]")
+            sys.exit(1)
+
+        # Get lineage
+        with Progress(console=console) as progress:
+            task = progress.add_task("Fetching lineage...", total=None)
+            lineage = client.get_flow_lineage(flow_luid)
+            progress.update(task, completed=True)
+
+        if lineage:
+            console.print(f"\n[green]✓ Lineage retrieved[/green]\n")
+            console.print(f"Flow: [bold]{lineage.get('name')}[/bold]")
+
+            upstream_tables = lineage.get("upstreamTables", [])
+            console.print(f"Upstream tables: {len(upstream_tables)}")
+
+            downstream = lineage.get("downstreamDatasources", [])
+            console.print(f"Downstream datasources: {len(downstream)}")
+
+            # Save to file
+            output_path = Path(output)
+            output_path.write_text(json.dumps(lineage, indent=2))
+            console.print(f"\n[green]✓ Lineage saved to {output}[/green]")
+        else:
+            console.print("[red]✗ No lineage data found[/red]")
+            sys.exit(1)
+
+        client.sign_out()
+
+    except Exception as e:
+        console.print(f"[red]✗ Error:[/red] {e}")
         sys.exit(1)
 
 
