@@ -1,0 +1,51 @@
+version: 2
+
+models:
+  - name: stg_public_hr_timesheet_sheet_sheet
+    description: "Staging model (migrated from Tableau Prep)"
+    meta:
+      tableau_prep_node_id: "b47568e4-fa44-4608-8b98-9ebd39a658ec"
+  - name: stg_public_hr_employee
+    description: "Staging model (migrated from Tableau Prep)"
+    meta:
+      tableau_prep_node_id: "e5ef980e-3081-4cff-8e1c-ad0dd0967745"
+  - name: stg_dbo_v_calendar_table
+    description: "Staging model (migrated from Tableau Prep)"
+    meta:
+      tableau_prep_node_id: "fc32ef41-9e61-401f-8002-a572c3a23c79"
+  - name: stg_public_hdm_entity
+    description: "Staging model (migrated from Tableau Prep)"
+    meta:
+      tableau_prep_node_id: "8b342ed1-b044-4502-9653-3694b7a5690d"
+  - name: stg_public_hr_contract
+    description: "Staging model (migrated from Tableau Prep)"
+    meta:
+      tableau_prep_node_id: "2b95b8f7-653b-4c6d-a23b-8ba2f2fdb600"
+  - name: stg_v_arbeitskalender
+    description: "Staging model (migrated from Tableau Prep)"
+    meta:
+      tableau_prep_node_id: "03a691ff-3d3e-4027-9cfb-06d623a366a0"
+  - name: stg_public_res_country
+    description: "Staging model (migrated from Tableau Prep)"
+    meta:
+      tableau_prep_node_id: "7c1749ff-47a0-4816-9b93-e15c29e54423"
+  - name: stg_dbo_spider_EmployeeList
+    description: "Staging model (migrated from Tableau Prep)"
+    meta:
+      tableau_prep_node_id: "8518e6a6-380b-4220-9532-eb1775de01ef"
+  - name: stg_public_hr_job
+    description: "Staging model (migrated from Tableau Prep)"
+    meta:
+      tableau_prep_node_id: "b777962d-35a5-48a3-91d8-6c141a658212"
+  - name: stg_public_hr_department
+    description: "Staging model (migrated from Tableau Prep)"
+    meta:
+      tableau_prep_node_id: "7154c59d-109a-4fd9-a42e-bd6d68c155bf"
+  - name: stg_public_hr_employee
+    description: "Staging model (migrated from Tableau Prep)"
+    meta:
+      tableau_prep_node_id: "e03186ce-be1f-4e95-b602-4db721902bb3"
+  - name: stg_public_hr_location
+    description: "Staging model (migrated from Tableau Prep)"
+    meta:
+      tableau_prep_node_id: "52724b8f-adce-40d4-a034-522c9b7795ce"

@@ -1,0 +1,194 @@
+version: 2
+
+sources:
+  - name: tableau_prep_source
+    description: "Data sources from Tableau Prep flow"
+    tables:
+      - name: public_hr_timesheet_sheet_sheet
+        description: "Source table (migrated from Tableau Prep)"
+        meta:
+          tableau_prep_node_id: "b47568e4-fa44-4608-8b98-9ebd39a658ec"
+          tableau_prep_node_name: "hr_timesheet_sheet_sheet"
+        columns:
+          - name: id
+            description: "integer field"
+          - name: create_date
+            description: "datetime field"
+          - name: write_uid
+            description: "integer field"
+          - name: create_uid
+            description: "integer field"
+          - name: employee_id
+            description: "integer field"
+      - name: public_hr_employee
+        description: "Source table (migrated from Tableau Prep)"
+        meta:
+          tableau_prep_node_id: "e5ef980e-3081-4cff-8e1c-ad0dd0967745"
+          tableau_prep_node_name: "hr_employee 2"
+        columns:
+          - name: id
+            description: "integer field"
+          - name: address_id
+            description: "integer field"
+          - name: create_date
+            description: "datetime field"
+          - name: ssnid
+            description: "string field"
+          - name: coach_id
+            description: "integer field"
+      - name: dbo_v_calendar_table
+        description: "Source table (migrated from Tableau Prep)"
+        meta:
+          tableau_prep_node_id: "fc32ef41-9e61-401f-8002-a572c3a23c79"
+          tableau_prep_node_name: "v_calendar_table"
+        columns:
+          - name: date_time
+            description: "datetime field"
+          - name: month_num
+            description: "integer field"
+          - name: month
+            description: "string field"
+          - name: month_german
+            description: "string field"
+          - name: month_long
+            description: "string field"
+      - name: public_hdm_entity
+        description: "Source table (migrated from Tableau Prep)"
+        meta:
+          tableau_prep_node_id: "8b342ed1-b044-4502-9653-3694b7a5690d"
+          tableau_prep_node_name: "hdm_entity (ent)"
+        columns:
+          - name: id
+            description: "integer field"
+          - name: rml_footer
+            description: "string field"
+          - name: create_date
+            description: "datetime field"
+          - name: rml_header
+            description: "string field"
+          - name: rml_paper_format
+            description: "string field"
+      - name: public_hr_contract
+        description: "Source table (migrated from Tableau Prep)"
+        meta:
+          tableau_prep_node_id: "2b95b8f7-653b-4c6d-a23b-8ba2f2fdb600"
+          tableau_prep_node_name: "hr_contract (hcon)"
+        columns:
+          - name: id
+            description: "integer field"
+          - name: working_hours
+            description: "integer field"
+          - name: trial_date_end
+            description: "date field"
+          - name: date_end
+            description: "date field"
+          - name: write_uid
+            description: "integer field"
+      - name: v_arbeitskalender
+        description: "Source table (migrated from Tableau Prep)"
+        meta:
+          tableau_prep_node_id: "03a691ff-3d3e-4027-9cfb-06d623a366a0"
+          tableau_prep_node_name: "v_arbeitskalender"
+        columns:
+          - name: Hours
+            description: "real field"
+          - name: Company
+            description: "string field"
+          - name: Date
+            description: "datetime field"
+      - name: public_res_country
+        description: "Source table (migrated from Tableau Prep)"
+        meta:
+          tableau_prep_node_id: "7c1749ff-47a0-4816-9b93-e15c29e54423"
+          tableau_prep_node_name: "res_country"
+        columns:
+          - name: id
+            description: "integer field"
+          - name: currency_id
+            description: "integer field"
+          - name: code
+            description: "string field"
+          - name: name
+            description: "string field"
+          - name: create_uid
+            description: "integer field"
+      - name: dbo_spider_EmployeeList
+        description: "Source table (migrated from Tableau Prep)"
+        meta:
+          tableau_prep_node_id: "8518e6a6-380b-4220-9532-eb1775de01ef"
+          tableau_prep_node_name: "spider_EmployeeList 2"
+        columns:
+          - name: spider_record_id
+            description: "integer field"
+          - name: datetimestarted
+            description: "datetime field"
+          - name: id
+            description: "integer field"
+          - name: name
+            description: "string field"
+          - name: short_name
+            description: "string field"
+      - name: public_hr_job
+        description: "Source table (migrated from Tableau Prep)"
+        meta:
+          tableau_prep_node_id: "b777962d-35a5-48a3-91d8-6c141a658212"
+          tableau_prep_node_name: "hr_job (hjob)"
+        columns:
+          - name: id
+            description: "integer field"
+          - name: create_date
+            description: "datetime field"
+          - name: write_uid
+            description: "integer field"
+          - name: create_uid
+            description: "integer field"
+          - name: requirements
+            description: "string field"
+      - name: public_hr_department
+        description: "Source table (migrated from Tableau Prep)"
+        meta:
+          tableau_prep_node_id: "7154c59d-109a-4fd9-a42e-bd6d68c155bf"
+          tableau_prep_node_name: "hr_department (hdep)"
+        columns:
+          - name: id
+            description: "integer field"
+          - name: create_date
+            description: "datetime field"
+          - name: color
+            description: "integer field"
+          - name: write_uid
+            description: "integer field"
+          - name: create_uid
+            description: "integer field"
+      - name: public_hr_employee
+        description: "Source table (migrated from Tableau Prep)"
+        meta:
+          tableau_prep_node_id: "e03186ce-be1f-4e95-b602-4db721902bb3"
+          tableau_prep_node_name: "hr_employee (hemp)"
+        columns:
+          - name: id
+            description: "integer field"
+          - name: address_id
+            description: "integer field"
+          - name: create_date
+            description: "datetime field"
+          - name: ssnid
+            description: "string field"
+          - name: coach_id
+            description: "integer field"
+      - name: public_hr_location
+        description: "Source table (migrated from Tableau Prep)"
+        meta:
+          tableau_prep_node_id: "52724b8f-adce-40d4-a034-522c9b7795ce"
+          tableau_prep_node_name: "hr_location"
+        columns:
+          - name: id
+            description: "integer field"
+          - name: create_uid
+            description: "integer field"
+          - name: name
+            description: "string field"
+          - name: nbr
+            description: "integer field"
+          - name: x_sql_code
+            description: "string field"

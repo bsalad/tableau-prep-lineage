@@ -1,0 +1,450 @@
+{
+  "flow_file": "220406_Flow_HR_Contract_HR_Statistics_DEV copy/flow",
+  "metadata": {
+    "num_nodes": 87,
+    "num_initial_nodes": 12,
+    "has_parameters": false
+  },
+  "node_types": {
+    "superNode": 73,
+    "input": 12,
+    "output": 2
+  },
+  "nodes": [
+    {
+      "id": "e785a5c4-4391-44ab-91f2-4aed3cb791cd",
+      "name": "Agg_target_hours_by_entity_year",
+      "type": ".v2018_2_3.SuperAggregate"
+    },
+    {
+      "id": "e0abb24a-cb91-40e8-b3f5-2e711c08d126",
+      "name": "Clean 25",
+      "type": ".v2018_2_3.SuperTransform"
+    },
+    {
+      "id": "06ca6e0b-b359-4374-9cd6-8e31b59d25d6",
+      "name": "Group work place",
+      "type": ".v2018_2_3.SuperTransform"
+    },
+    {
+      "id": "b47568e4-fa44-4608-8b98-9ebd39a658ec",
+      "name": "hr_timesheet_sheet_sheet",
+      "type": ".v1.LoadSql"
+    },
+    {
+      "id": "a3394f7e-4d47-4f9d-899f-271134ce4583",
+      "name": "Clean 16",
+      "type": ".v2018_2_3.SuperTransform"
+    },
+    {
+      "id": "c576b405-a946-473d-8b56-a0c79969ffd4",
+      "name": "Clean 13",
+      "type": ".v2018_2_3.SuperTransform"
+    },
+    {
+      "id": "e5ef980e-3081-4cff-8e1c-ad0dd0967745",
+      "name": "hr_employee 2",
+      "type": ".v1.LoadSql"
+    },
+    {
+      "id": "d0e5e8f6-84d6-4c7c-a10a-11f46057415b",
+      "name": "Union 3",
+      "type": ".v2018_2_3.SuperUnion"
+    },
+    {
+      "id": "2ea6b687-b81b-45c7-82f9-34a947c96033",
+      "name": "Check Bestand",
+      "type": ".v2018_2_3.SuperAggregate"
+    },
+    {
+      "id": "52728c63-4e23-48d3-9a81-6c589e374b4d",
+      "name": "Agg by Ent",
+      "type": ".v2018_2_3.SuperAggregate"
+    },
+    {
+      "id": "cc037bc3-c05b-497b-81c4-cdf7c38a4c44",
+      "name": "Union 5",
+      "type": ".v2018_2_3.SuperUnion"
+    },
+    {
+      "id": "6c0e26bf-6dba-4a5c-b286-012407062923",
+      "name": "calc_exit_date",
+      "type": ".v2018_2_3.SuperTransform"
+    },
+    {
+      "id": "ba1bc7eb-5a97-4447-a84d-fd09f25d8302",
+      "name": "Clean 11",
+      "type": ".v2018_2_3.SuperTransform"
+    },
+    {
+      "id": "060826ae-19d0-4a7a-b1b2-c604a3469633",
+      "name": "Join 27",
+      "type": ".v2018_2_3.SuperJoin"
+    },
+    {
+      "id": "24c6f053-8dcc-44ff-9460-cc1d326cb067",
+      "name": "Union 4",
+      "type": ".v2018_2_3.SuperUnion"
+    },
+    {
+      "id": "fc32ef41-9e61-401f-8002-a572c3a23c79",
+      "name": "v_calendar_table",
+      "type": ".v1.LoadSql"
+    },
+    {
+      "id": "2b630502-c7bc-40e5-899e-553bbf8c61c7",
+      "name": "Aggregate 3",
+      "type": ".v2018_2_3.SuperAggregate"
+    },
+    {
+      "id": "b3391862-0a00-4a0f-b1f9-335354c90e8d",
+      "name": "Join 9",
+      "type": ".v2018_2_3.SuperJoin"
+    },
+    {
+      "id": "2d58734f-d4fd-4192-9bb0-16d96c67c79f",
+      "name": "Ent. Forum 958",
+      "type": ".v2018_2_3.SuperTransform"
+    },
+    {
+      "id": "8b342ed1-b044-4502-9653-3694b7a5690d",
+      "name": "hdm_entity (ent)",
+      "type": ".v1.LoadSql"
+    },
+    {
+      "id": "d76d9571-0ed0-4fcd-abde-ec675490399f",
+      "name": "Join 8",
+      "type": ".v2018_2_3.SuperJoin"
+    },
+    {
+      "id": "d31a602c-def9-4774-a501-a4ff7ae706a6",
+      "name": "Clean 14",
+      "type": ".v2018_2_3.SuperTransform"
+    },
+    {
+      "id": "c2200210-e00b-4056-86e6-12da99025c6f",
+      "name": "Aggregate 7",
+      "type": ".v2018_2_3.SuperAggregate"
+    },
+    {
+      "id": "7223ece0-35c1-4485-b70c-ffdeb94ad6bb",
+      "name": "Agg by Ent & Date",
+      "type": ".v2018_2_3.SuperAggregate"
+    },
+    {
+      "id": "f6dcaa16-f721-438c-8371-495391a15162",
+      "name": "Clean 18",
+      "type": ".v2018_2_3.SuperTransform"
+    },
+    {
+      "id": "2b95b8f7-653b-4c6d-a23b-8ba2f2fdb600",
+      "name": "hr_contract (hcon)",
+      "type": ".v1.LoadSql"
+    },
+    {
+      "id": "577175d9-e1cb-46dc-8264-5bb541c9d92c",
+      "name": "Join 8",
+      "type": ".v2018_2_3.SuperJoin"
+    },
+    {
+      "id": "c5ad5e4f-2423-45a4-b9a6-46e027b48d9f",
+      "name": "Clean 27",
+      "type": ".v2018_2_3.SuperTransform"
+    },
+    {
+      "id": "6f28f83e-6147-48d8-83d1-7eb8508c3db2",
+      "name": "Join 9",
+      "type": ".v2018_2_3.SuperJoin"
+    },
+    {
+      "id": "4138d4db-4d9a-4695-9bc2-f038acf1c9d4",
+      "name": "Join 23",
+      "type": ".v2018_2_3.SuperJoin"
+    },
+    {
+      "id": "c4e47b2e-24db-4590-b226-2c6e5cf85b80",
+      "name": "prep re-est EMp_ID",
+      "type": ".v2018_2_3.SuperTransform"
+    },
+    {
+      "id": "2ec37206-8b04-4b6e-b76c-2bd6b6dcf28e",
+      "name": "EMP ID",
+      "type": ".v2018_2_3.SuperTransform"
+    },
+    {
+      "id": "ed52819e-94eb-474b-97e6-c7c24fe0d078",
+      "name": "FTE with PiC",
+      "type": ".v1.PublishExtract"
+    },
+    {
+      "id": "0650805f-9006-406f-a0a0-dad5e0d986c2",
+      "name": "Clean 23",
+      "type": ".v2018_2_3.SuperTransform"
+    },
+    {
+      "id": "9a1efccb-4946-4594-afc5-0c976314df58",
+      "name": "Clean 24",
+      "type": ".v2018_2_3.SuperTransform"
+    },
+    {
+      "id": "03a691ff-3d3e-4027-9cfb-06d623a366a0",
+      "name": "v_arbeitskalender",
+      "type": ".v1.LoadSql"
+    },
+    {
+      "id": "12f492d6-e967-43f5-b23e-376609aa829e",
+      "name": "Clean 9",
+      "type": ".v2018_2_3.SuperTransform"
+    },
+    {
+      "id": "09b89863-9f04-4293-94f3-fd09df146108",
+      "name": "Union 2",
+      "type": ".v2018_2_3.SuperUnion"
+    },
+    {
+      "id": "a3b58da9-cef0-4651-ab0e-5cabd6e0a9b9",
+      "name": "END",
+      "type": ".v2018_2_3.SuperTransform"
+    },
+    {
+      "id": "b6ecbfd2-0865-4508-8d5e-0f103670b0a1",
+      "name": "Bestand",
+      "type": ".v2018_2_3.SuperAggregate"
+    },
+    {
+      "id": "fb25628c-2b46-4ec6-8723-deb1e024a775",
+      "name": "Clean 26",
+      "type": ".v2018_2_3.SuperTransform"
+    },
+    {
+      "id": "35317e88-b1d4-495a-ac74-22960a47e1f7",
+      "name": "Clean 6",
+      "type": ".v2018_2_3.SuperTransform"
+    },
+    {
+      "id": "9a801f7d-f4b8-4c0f-a7cd-47f071fdb78a",
+      "name": "Ent. World 957",
+      "type": ".v2018_2_3.SuperTransform"
+    },
+    {
+      "id": "5a9cf301-98c4-4aea-bfb4-6281c539c87b",
+      "name": "Clean 7",
+      "type": ".v2018_2_3.SuperTransform"
+    },
+    {
+      "id": "7c1749ff-47a0-4816-9b93-e15c29e54423",
+      "name": "res_country",
+      "type": ".v1.LoadSql"
+    },
+    {
+      "id": "8518e6a6-380b-4220-9532-eb1775de01ef",
+      "name": "spider_EmployeeList 2",
+      "type": ".v1.LoadSql"
+    },
+    {
+      "id": "789b64b3-200f-43cc-8c06-4f5da74f289a",
+      "name": "timesheet",
+      "type": ".v2018_2_3.SuperTransform"
+    },
+    {
+      "id": "a4908d05-b8b7-4638-8a32-499c2cdcb0ca",
+      "name": "Clean 4",
+      "type": ".v2018_2_3.SuperTransform"
+    },
+    {
+      "id": "a7ca63e4-bb63-4a04-9e4e-bed9945a2a8b",
+      "name": "w/ Emp ID",
+      "type": ".v2018_2_3.SuperTransform"
+    },
+    {
+      "id": "a9847c3b-82d9-4e69-921f-2b114dba405c",
+      "name": "calc_contract_end_date",
+      "type": ".v2018_2_3.SuperTransform"
+    },
+    {
+      "id": "fccbebb2-7acf-40a7-86c4-328256da6d45",
+      "name": "Join 10",
+      "type": ".v2018_2_3.SuperJoin"
+    },
+    {
+      "id": "873ec1c9-6149-493d-909d-79e52d0d1475",
+      "name": "join_for_total_target_hours_by_entity_&_month_year",
+      "type": ".v2018_2_3.SuperJoin"
+    },
+    {
+      "id": "a4bd0f40-0b1a-4e07-93c9-9e6f59172cb1",
+      "name": "Aggregate 2",
+      "type": ".v2018_2_3.SuperAggregate"
+    },
+    {
+      "id": "0e52fc52-4062-4870-a303-050ecc99b38f",
+      "name": "start: is contract start also entry date",
+      "type": ".v2018_2_3.SuperTransform"
+    },
+    {
+      "id": "1f16695d-95c9-4d73-9497-6cd0b084d2fc",
+      "name": "Ent. Int 987",
+      "type": ".v2018_2_3.SuperTransform"
+    },
+    {
+      "id": "ad750517-516f-4dbd-a965-f02a7668eaf3",
+      "name": "Join 20",
+      "type": ".v2018_2_3.SuperJoin"
+    },
+    {
+      "id": "aeb3c2c3-f080-4ae7-aa96-ccebc4012dfe",
+      "name": "Clean 24",
+      "type": ".v2018_2_3.SuperTransform"
+    },
+    {
+      "id": "ce201ab7-ec50-4144-871a-36f96b4ff546",
+      "name": "remove_duplicate_columns",
+      "type": ".v2018_2_3.SuperTransform"
+    },
+    {
+      "id": "77244ac4-396c-4205-beab-0a57909e5a81",
+      "name": "All other Ent.",
+      "type": ".v2018_2_3.SuperTransform"
+    },
+    {
+      "id": "e0f101c9-5143-481d-9b02-518b9f352115",
+      "name": "calc. hours",
+      "type": ".v2018_2_3.SuperTransform"
+    },
+    {
+      "id": "ed6839c6-4224-460b-8674-885e85f6af34",
+      "name": "Clean 25",
+      "type": ".v2018_2_3.SuperTransform"
+    },
+    {
+      "id": "13e0c3d0-439d-40d9-9641-6b24a809e59e",
+      "name": "Join 19",
+      "type": ".v2018_2_3.SuperJoin"
+    },
+    {
+      "id": "58e060df-c928-45bc-8a3b-cbc5b8197c37",
+      "name": "Output",
+      "type": ".v1.PublishExtract"
+    },
+    {
+      "id": "e9d29541-ea7b-43d7-a63d-d6129a6fe12e",
+      "name": "wca",
+      "type": ".v2018_2_3.SuperTransform"
+    },
+    {
+      "id": "054bc87d-5e64-48af-bb3a-e907a9b26aec",
+      "name": "Join 25",
+      "type": ".v2018_2_3.SuperJoin"
+    },
+    {
+      "id": "b777962d-35a5-48a3-91d8-6c141a658212",
+      "name": "hr_job (hjob)",
+      "type": ".v1.LoadSql"
+    },
+    {
+      "id": "7154c59d-109a-4fd9-a42e-bd6d68c155bf",
+      "name": "hr_department (hdep)",
+      "type": ".v1.LoadSql"
+    },
+    {
+      "id": "28dd0cd2-afdc-466c-9e1e-2637a6eb0d49",
+      "name": "calc_weighted target hours",
+      "type": ".v2018_2_3.SuperTransform"
+    },
+    {
+      "id": "73d96bb4-87d4-4bde-a97d-bf5b990c2ec8",
+      "name": "Union 6",
+      "type": ".v2018_2_3.SuperUnion"
+    },
+    {
+      "id": "09ad56ff-77fd-4b6c-b359-26783672fcb4",
+      "name": "Ent. AG 989",
+      "type": ".v2018_2_3.SuperTransform"
+    },
+    {
+      "id": "e03186ce-be1f-4e95-b602-4db721902bb3",
+      "name": "hr_employee (hemp)",
+      "type": ".v1.LoadSql"
+    },
+    {
+      "id": "42ab1893-be41-4942-b846-674d6dab6c7c",
+      "name": "Join 10",
+      "type": ".v2018_2_3.SuperJoin"
+    },
+    {
+      "id": "88e230eb-e7c7-4b75-8ce4-9b1d6933abf3",
+      "name": "Clean 22",
+      "type": ".v2018_2_3.SuperTransform"
+    },
+    {
+      "id": "8fd1134c-958f-4ddf-ac35-f9110757fc81",
+      "name": "Clean 10",
+      "type": ".v2018_2_3.SuperTransform"
+    },
+    {
+      "id": "1d416b32-89af-4a28-94d0-c98a4559fbd5",
+      "name": "Clean 19",
+      "type": ".v2018_2_3.SuperTransform"
+    },
+    {
+      "id": "3d77f4b9-0719-43b0-b0b9-f85fbc59eadc",
+      "name": "Join 11",
+      "type": ".v2018_2_3.SuperJoin"
+    },
+    {
+      "id": "6242bf49-13d8-40e1-8c81-5a71e1bfe9f3",
+      "name": "Join 12",
+      "type": ".v2018_2_3.SuperJoin"
+    },
+    {
+      "id": "48d70d51-591d-45c6-92b5-8f578fc22cab",
+      "name": "Clean 25",
+      "type": ".v2018_2_3.SuperTransform"
+    },
+    {
+      "id": "52724b8f-adce-40d4-a034-522c9b7795ce",
+      "name": "hr_location",
+      "type": ".v1.LoadSql"
+    },
+    {
+      "id": "37394d63-636e-4ce0-834d-2029df3d71ba",
+      "name": "Clean 12",
+      "type": ".v2018_2_3.SuperTransform"
+    },
+    {
+      "id": "4eca7421-8dab-4120-b3ae-887490c356c6",
+      "name": "Clean 21",
+      "type": ".v2018_2_3.SuperTransform"
+    },
+    {
+      "id": "e0fa537d-8c92-4203-857f-9af5c0e01aa0",
+      "name": "Join 29",
+      "type": ".v2018_2_3.SuperJoin"
+    },
+    {
+      "id": "60ffdb95-062b-4654-8e73-0a989b3a0cfe",
+      "name": "join_for_total_target_hours_by_entity & year",
+      "type": ".v2018_2_3.SuperJoin"
+    },
+    {
+      "id": "c4dad505-2cb1-4b0b-833a-1d4421f1e5e9",
+      "name": "Clean 5",
+      "type": ".v2018_2_3.SuperTransform"
+    },
+    {
+      "id": "d652ead3-97d2-4527-a48e-aa52966c7bb9",
+      "name": "PARA years",
+      "type": ".v2018_2_3.SuperTransform"
+    },
+    {
+      "id": "cda43765-3b75-45d2-b8e0-656ee7fe4daa",
+      "name": "Clean 8",
+      "type": ".v2018_2_3.SuperTransform"
+    },
+    {
+      "id": "5ecf4a06-dff3-4296-9fe7-a45ce390369f",
+      "name": "Aggregate 12",
+      "type": ".v2018_2_3.SuperAggregate"
+    }
+  ]
+}

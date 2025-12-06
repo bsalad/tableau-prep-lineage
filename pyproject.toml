@@ -1,0 +1,82 @@
+[project]
+name = "tableau-lineage-extractor"
+version = "0.1.0"
+description = "Extract column lineage from Tableau Prep flows and migrate to dbt"
+authors = [{name = "Benchi", email = "benchi@example.com"}]
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+
+dependencies = [
+    "pydantic>=2.0",
+    "networkx>=3.0",
+    "sqlalchemy>=2.0",
+    "tableauserverclient>=0.28",
+    "jinja2>=3.1",
+    "sqlparse>=0.4",
+    "sqlglot>=20.0",
+    "click>=8.1",
+    "rich>=13.0",
+    "pyyaml>=6.0",
+    "structlog>=23.0",
+    "python-dotenv>=1.0",
+    "tqdm>=4.66",
+]
+
+[project.optional-dependencies]
+dbt = [
+    "dbt-core>=1.7",
+    "dbt-snowflake>=1.7",
+    "dbt-bigquery>=1.7",
+    "dbt-postgres>=1.7",
+]
+validation = [
+    "great-expectations>=0.18",
+    "pandas>=2.0",
+]
+viz = [
+    "plotly>=5.0",
+    "dash>=2.14",
+]
+dev = [
+    "pytest>=7.4",
+    "pytest-cov>=4.1",
+    "pytest-mock>=3.11",
+    "black>=23.0",
+    "ruff>=0.1",
+    "mypy>=1.5",
+    "pre-commit>=3.4",
+]
+all = [
+    "tableau-lineage-extractor[dbt,validation,viz,dev]",
+]
+
+[project.scripts]
+tableau-lineage = "tableau_lineage.cli:main"
+
+[tool.black]
+line-length = 100
+target-version = ['py311']
+
+[tool.ruff]
+select = ["E", "F", "I", "N", "W", "UP"]
+line-length = 100
+target-version = "py311"
+
+[tool.mypy]
+python_version = "3.11"
+strict = true
+warn_return_any = true
+warn_unused_configs = true
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+python_classes = ["Test*"]
+python_functions = ["test_*"]
+addopts = "--cov=src --cov-report=html --cov-report=term-missing"
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"

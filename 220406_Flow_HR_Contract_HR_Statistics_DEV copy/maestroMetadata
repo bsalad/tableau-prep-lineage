@@ -1,0 +1,195 @@
+{
+  "majorVersion" : 1,
+  "minorVersion" : 0,
+  "flowEntryName" : "flow",
+  "displaySettingsEntryName" : "displaySettings",
+  "isPackagedMaestroDocument" : false,
+  "documentFeaturesUsedInDocument" : [ {
+    "id" : "nodeProperty.v2019_1_3.PrimaryKey",
+    "featureName" : "",
+    "firstSoftwareVersionSupportedIn" : {
+      "year" : 2019,
+      "quarterOfYear" : 1,
+      "versionString" : "2019.1.3",
+      "indexOfRelease" : 3
+    },
+    "notSupportedMessages" : [ "it_IT::Chiavi primarie incluse in fasi (supportato nelle versioni 2019.1.3 e successive)", "fr_CA::Clés primaires incluses dans les étapes (pris en charge dans la version 2019.1.3 et versions ultérieures)", "sv_SE::Primärnycklar inkluderade i steg (stöds i version 2019.1.3 och senare)", "pt_BR::Chaves primárias incluídas nas etapas (suportado na versão 2019.1.3 e posteriores)", "th_TH::มีคีย์หลักอยู่ในขั้นตอน (รองรับในเวอร์ชัน 2019.1.3 และใหม่กว่า)", "fr_FR::Clés primaires incluses dans les étapes (pris en charge dans la version 2019.1.3 et versions ultérieures)", "ja_JP::ステップに含まれるプライマリ キー (バージョン 2019.1.3 以降でサポートされています)", "de_DE::In Schritten enthaltene Primärschlüssel (unterstützt in Version 2019.1.3 und höher)", "en_GB::Primary Keys Included in Steps (supported in version 2019.1.3 and later)", "zh_TW::步驟中包含的主索引鍵 (版本 2019.1.3 及更高版本中支援)", "ko_KR::단계에 포함된 기본 키(버전 2019.1.3 이상에서 지원됨)", "en_US::Primary Keys Included in Steps (supported in version 2019.1.3 and later)", "ga_IE::3902-表|14659-表|Pяımäяy Kéys İฑçłűďéď ıฑ Ştéps| (sűppoяtéď ıฑ véяsıoฑ 2019.1.3 äฑď łätéя)|", "es_ES::Claves principales incluidas en pasos (admitido en la versión 2019.1.3 y posteriores)", "zh_CN::步骤中包括的主键 (版本 2019.1.3 及更高版本中支持)" ],
+    "minimumCompatibleSoftwareVersion" : {
+      "year" : 2019,
+      "quarterOfYear" : 1,
+      "versionString" : "2019.1.3",
+      "indexOfRelease" : 3
+    }
+  }, {
+    "id" : "nodeProperty.v2019_1_3.ForeignKeyPerField",
+    "featureName" : "",
+    "firstSoftwareVersionSupportedIn" : {
+      "year" : 2019,
+      "quarterOfYear" : 1,
+      "versionString" : "2019.1.3",
+      "indexOfRelease" : 3
+    },
+    "notSupportedMessages" : [ "it_IT::Chiavi esterne incluse per i campi (supportato nelle versioni 2019.1.3 e successive)", "fr_CA::Clés étrangères incluses pour les champs (pris en charge dans la version 2019.1.3 et versions ultérieures)", "sv_SE::Sekundärnycklar inkluderade för fält (stöds i version 2019.1.3 och senare)", "pt_BR::Chaves estrangeiras incluídas para campos (suportado na versão 2019.1.3 e posteriores)", "th_TH::มีคีย์นอกอยู่ในช่อง (รองรับในเวอร์ชัน 2019.1.3 และใหม่กว่า)", "fr_FR::Clés étrangères incluses pour les champs (pris en charge dans la version 2019.1.3 et versions ultérieures)", "ja_JP::フィールドに含まれる外部キー (バージョン 2019.1.3 以降でサポートされています)", "de_DE::Für Felder enthaltene Fremdschlüssel (unterstützt in Version 2019.1.3 und höher)", "en_GB::Foreign Keys Included for Fields (supported in version 2019.1.3 and later)", "zh_TW::欄位包含的外部索引鍵 (版本 2019.1.3 及更高版本中支援)", "ko_KR::필드에 대해 포함된 외래 키(버전 2019.1.3 이상에서 지원됨)", "en_US::Foreign Keys Included for Fields (supported in version 2019.1.3 and later)", "ga_IE::3902-表|30487-表|Foяéıgฑ Kéys İฑçłűďéď foя Fıéłďs| (sűppoяtéď ıฑ véяsıoฑ 2019.1.3 äฑď łätéя)|", "es_ES::Claves externas incluidas para campos (admitido en la versión 2019.1.3 y posteriores)", "zh_CN::为字段包括的外键 (版本 2019.1.3 及更高版本中支持)" ],
+    "minimumCompatibleSoftwareVersion" : {
+      "year" : 2019,
+      "quarterOfYear" : 1,
+      "versionString" : "2019.1.3",
+      "indexOfRelease" : 3
+    }
+  }, {
+    "id" : "nodeProperty.v2019_1_3.ForeignKeyPerNode",
+    "featureName" : "",
+    "firstSoftwareVersionSupportedIn" : {
+      "year" : 2019,
+      "quarterOfYear" : 1,
+      "versionString" : "2019.1.3",
+      "indexOfRelease" : 3
+    },
+    "notSupportedMessages" : [ "it_IT::Chiavi esterne incluse in fasi (supportato nelle versioni 2019.1.3 e successive)", "fr_CA::Clés étrangères incluses dans les étapes (pris en charge dans la version 2019.1.3 et versions ultérieures)", "sv_SE::Sekundärnycklar inkluderade i steg (stöds i version 2019.1.3 och senare)", "pt_BR::Chaves estrangeiras incluídas nas etapas (suportado na versão 2019.1.3 e posteriores)", "th_TH::มีคีย์นอกอยู่ในขั้นตอน (รองรับในเวอร์ชัน 2019.1.3 และใหม่กว่า)", "fr_FR::Clés étrangères incluses dans les étapes (pris en charge dans la version 2019.1.3 et versions ultérieures)", "ja_JP::ステップに含まれる外部キー (バージョン 2019.1.3 以降でサポートされています)", "de_DE::In Schritten enthaltene Fremdschlüssel (unterstützt in Version 2019.1.3 und höher)", "en_GB::Foreign Keys Included in Steps (supported in version 2019.1.3 and later)", "zh_TW::步驟中包含的外部索引鍵 (版本 2019.1.3 及更高版本中支援)", "ko_KR::단계에 포함된 외래 키(버전 2019.1.3 이상에서 지원됨)", "en_US::Foreign Keys Included in Steps (supported in version 2019.1.3 and later)", "ga_IE::3902-表|5943-表|Foяéıgฑ Kéys İฑçłűďéď ıฑ Ştéps| (sűppoяtéď ıฑ véяsıoฑ 2019.1.3 äฑď łätéя)|", "es_ES::Claves externas incluidas en pasos (admitido en la versión 2019.1.3 y posteriores)", "zh_CN::步骤中包括的外键 (版本 2019.1.3 及更高版本中支持)" ],
+    "minimumCompatibleSoftwareVersion" : {
+      "year" : 2019,
+      "quarterOfYear" : 1,
+      "versionString" : "2019.1.3",
+      "indexOfRelease" : 3
+    }
+  }, {
+    "id" : "node.v2019_2_3.DuplicateColumn",
+    "featureName" : "",
+    "firstSoftwareVersionSupportedIn" : {
+      "year" : 2019,
+      "quarterOfYear" : 2,
+      "versionString" : "2019.2.3",
+      "indexOfRelease" : 3
+    },
+    "notSupportedMessages" : [ "it_IT::Campi duplicati (supportato nelle versioni 2019.2.3 e successive)", "fr_CA::Champs en double (pris en charge dans la version 2019.2.3 et versions ultérieures)", "sv_SE::Duplicera fält (stöds i version 2019.2.3 och senare)", "pt_BR::Campos duplicados (suportado na versão 2019.2.3 e posteriores)", "th_TH::ช่องที่ทำซ้ำ (รองรับในเวอร์ชัน 2019.2.3 และใหม่กว่า)", "fr_FR::Champs en double (pris en charge dans la version 2019.2.3 et versions ultérieures)", "ja_JP::フィールドの複製 (バージョン 2019.2.3 以降でサポートされています)", "de_DE::Felder duplizieren (unterstützt in Version 2019.2.3 und höher)", "en_GB::Duplicate Fields (supported in version 2019.2.3 and later)", "zh_TW::重複欄位 (版本 2019.2.3 及更高版本中支援)", "ko_KR::필드 복제(버전 2019.2.3 이상에서 지원됨)", "en_US::Duplicate Fields (supported in version 2019.2.3 and later)", "ga_IE::3902-表|467-表|Ðűpłıçäté Fıéłďs| (sűppoяtéď ıฑ véяsıoฑ 2019.2.3 äฑď łätéя)|", "es_ES::Duplicar campos (admitido en la versión 2019.2.3 y posteriores)", "zh_CN::重复字段 (版本 2019.2.3 及更高版本中支持)" ],
+    "minimumCompatibleSoftwareVersion" : {
+      "year" : 2019,
+      "quarterOfYear" : 2,
+      "versionString" : "2019.2.3",
+      "indexOfRelease" : 3
+    }
+  }, {
+    "id" : "document.v2021_1_3.Flow",
+    "featureName" : "",
+    "firstSoftwareVersionSupportedIn" : {
+      "year" : 2021,
+      "quarterOfYear" : 1,
+      "versionString" : "2021.1.3",
+      "indexOfRelease" : 3
+    },
+    "notSupportedMessages" : [ "it_IT::Fasi di previsione (supportato nelle versioni 2021.1.3 e successive)", "fr_CA::Étapes de prédiction (pris en charge dans la version 2021.1.3 et versions ultérieures)", "sv_SE::Förutsägelsesteg (stöds i version 2021.1.3 och senare)", "pt_BR::Etapas de previsão (suportado na versão 2021.1.3 e posteriores)", "th_TH::ขั้นตอนการคาดการณ์ (รองรับในเวอร์ชัน 2021.1.3 และใหม่กว่า)", "fr_FR::Étapes de prédiction (pris en charge dans la version 2021.1.3 et versions ultérieures)", "ja_JP::予測ステップ (バージョン 2021.1.3 以降でサポートされています)", "de_DE::Prognoseschritte (unterstützt in Version 2021.1.3 und höher)", "en_GB::Prediction Steps (supported in version 2021.1.3 and later)", "zh_TW::預測步驟 (版本 2021.1.3 及更高版本中支援)", "ko_KR::예측 단계(버전 2021.1.3 이상에서 지원됨)", "en_US::Prediction Steps (supported in version 2021.1.3 and later)", "ga_IE::3902-表|Prediction Steps (sűppoяtéď ıฑ véяsıoฑ 2021.1.3 äฑď łätéя)|", "es_ES::Pasos de predicción (admitido en la versión 2021.1.3 y posteriores)", "zh_CN::预测步骤 (版本 2021.1.3 及更高版本中支持)" ],
+    "minimumCompatibleSoftwareVersion" : {
+      "year" : 2019,
+      "quarterOfYear" : 1,
+      "versionString" : "2019.1.3",
+      "indexOfRelease" : 3
+    }
+  }, {
+    "id" : "node.v2019_1_4.Remap",
+    "featureName" : "",
+    "firstSoftwareVersionSupportedIn" : {
+      "year" : 2019,
+      "quarterOfYear" : 1,
+      "versionString" : "2019.1.4",
+      "indexOfRelease" : 4
+    },
+    "notSupportedMessages" : [ "it_IT::Raggruppa valori tramite corrispondenze ruolo dati (supportato nelle versioni 2019.1.4 e successive)", "fr_CA::Regrouper des valeurs en utilisant des correspondances de types de données (pris en charge dans la version 2019.1.4 et versions ultérieures)", "sv_SE::Gruppera värden med datarollmatchningar (stöds i version 2019.1.4 och senare)", "pt_BR::Agrupar valores usando correspondências de funções de dados (suportado na versão 2019.1.4 e posteriores)", "th_TH::จัดกลุ่มค่าโดยใช้การจับคู่บทบาทข้อมูล (รองรับในเวอร์ชัน 2019.1.4 และใหม่กว่า)", "fr_FR::Regrouper des valeurs en utilisant des correspondances de types de données (pris en charge dans la version 2019.1.4 et versions ultérieures)", "ja_JP::データの役割の一致を使用した値のグループ (バージョン 2019.1.4 以降でサポートされています)", "de_DE::Werte über Datenrollenübereinstimmungen gruppieren (unterstützt in Version 2019.1.4 und höher)", "en_GB::Group Values using Data Role Matches (supported in version 2019.1.4 and later)", "zh_TW::使用資料角色符合將值分組 (版本 2019.1.4 及更高版本中支援)", "ko_KR::데이터 역할 일치를 통해 값 그룹화(버전 2019.1.4 이상에서 지원됨)", "en_US::Group Values using Data Role Matches (supported in version 2019.1.4 and later)", "ga_IE::3902-表|21788-表|Gяoűp Ɣäłűés űsıฑg Ðätä Яołé Mätçhés| (sűppoяtéď ıฑ véяsıoฑ 2019.1.4 äฑď łätéя)|", "es_ES::Agrupar valores que utilicen coincidencias de funciones de datos (admitido en la versión 2019.1.4 y posteriores)", "zh_CN::使用数据角色匹配将值分组 (版本 2019.1.4 及更高版本中支持)" ],
+    "minimumCompatibleSoftwareVersion" : {
+      "year" : 2018,
+      "quarterOfYear" : 1,
+      "versionString" : "2018.1.1",
+      "indexOfRelease" : 1
+    }
+  }, {
+    "id" : "directlyregistered.v2020_1_3.Lod",
+    "featureName" : "",
+    "firstSoftwareVersionSupportedIn" : {
+      "year" : 2020,
+      "quarterOfYear" : 1,
+      "versionString" : "2020.1.3",
+      "indexOfRelease" : 3
+    },
+    "notSupportedMessages" : [ "it_IT::Calcoli Level of Detail (supportato nelle versioni 2020.1.3 e successive)", "fr_CA::Calculs de niveau de détail (pris en charge dans la version 2020.1.3 et versions ultérieures)", "sv_SE::Beräkningar av detaljnivå (stöds i version 2020.1.3 och senare)", "pt_BR::Nível de cálculos de detalhe (suportado na versão 2020.1.3 e posteriores)", "th_TH::การคำนวณระดับของรายละเอียด (รองรับในเวอร์ชัน 2020.1.3 และใหม่กว่า)", "fr_FR::Calculs de niveau de détail (pris en charge dans la version 2020.1.3 et versions ultérieures)", "ja_JP::詳細レベルの計算 (バージョン 2020.1.3 以降でサポートされています)", "de_DE::Detailgenauigkeitsberechnungen (unterstützt in Version 2020.1.3 und höher)", "en_GB::Level of Detail Calculations (supported in version 2020.1.3 and later)", "zh_TW::詳細等級計算 (版本 2020.1.3 及更高版本中支援)", "ko_KR::세부 수준 계산(버전 2020.1.3 이상에서 지원됨)", "en_US::Level of Detail Calculations (supported in version 2020.1.3 and later)", "ga_IE::3902-表|Level of Detail Calculations (sűppoяtéď ıฑ véяsıoฑ 2020.1.3 äฑď łätéя)|", "es_ES::Cálculos de nivel de detalle (admitido en la versión 2020.1.3 y posteriores)", "zh_CN::详细级别计算 (版本 2020.1.3 及更高版本中支持)" ],
+    "minimumCompatibleSoftwareVersion" : null
+  }, {
+    "id" : "node.v2018_2_3.SuperJoin",
+    "featureName" : "",
+    "firstSoftwareVersionSupportedIn" : {
+      "year" : 2018,
+      "quarterOfYear" : 2,
+      "versionString" : "2018.2.3",
+      "indexOfRelease" : 3
+    },
+    "notSupportedMessages" : [ "it_IT::Azioni in join (supportato nelle versioni 2018.2.3 e successive)", "fr_CA::Actions dans la jointure (pris en charge dans la version 2018.2.3 et versions ultérieures)", "sv_SE::Åtgärder i Koppla (stöds i version 2018.2.3 och senare)", "pt_BR::Ações ao unir colunas (suportado na versão 2018.2.3 e posteriores)", "th_TH::การดำเนินการในผนวก (รองรับในเวอร์ชัน 2018.2.3 และใหม่กว่า)", "fr_FR::Actions dans la jointure (pris en charge dans la version 2018.2.3 et versions ultérieures)", "ja_JP::結合内のアクション (バージョン 2018.2.3 以降でサポートされています)", "de_DE::Aktionen in Verknüpfen (unterstützt in Version 2018.2.3 und höher)", "en_GB::Actions in Join (supported in version 2018.2.3 and later)", "zh_TW::聯集中的操作 (版本 2018.2.3 及更高版本中支援)", "ko_KR::조인 작업 수(버전 2018.2.3 이상에서 지원됨)", "en_US::Actions in Join (supported in version 2018.2.3 and later)", "ga_IE::3902-表|22794-表|Åçtıoฑs ıฑ لoıฑ| (sűppoяtéď ıฑ véяsıoฑ 2018.2.3 äฑď łätéя)|", "es_ES::Acciones en unión de columnas (admitido en la versión 2018.2.3 y posteriores)", "zh_CN::联接中的操作 (版本 2018.2.3 及更高版本中支持)" ],
+    "minimumCompatibleSoftwareVersion" : {
+      "year" : 2018,
+      "quarterOfYear" : 2,
+      "versionString" : "2018.2.3",
+      "indexOfRelease" : 3
+    }
+  }, {
+    "id" : "node.v2018_2_3.SuperAggregate",
+    "featureName" : "",
+    "firstSoftwareVersionSupportedIn" : {
+      "year" : 2018,
+      "quarterOfYear" : 2,
+      "versionString" : "2018.2.3",
+      "indexOfRelease" : 3
+    },
+    "notSupportedMessages" : [ "it_IT::Azioni in aggregato (supportato nelle versioni 2018.2.3 e successive)", "fr_CA::Actions dans l''agrégation (pris en charge dans la version 2018.2.3 et versions ultérieures)", "sv_SE::Åtgärder i Aggregera (stöds i version 2018.2.3 och senare)", "pt_BR::Ações ao agregar (suportado na versão 2018.2.3 e posteriores)", "th_TH::การดำเนินการในรวม (รองรับในเวอร์ชัน 2018.2.3 และใหม่กว่า)", "fr_FR::Actions dans l''agrégation (pris en charge dans la version 2018.2.3 et versions ultérieures)", "ja_JP::集計内のアクション (バージョン 2018.2.3 以降でサポートされています)", "de_DE::Aktionen in Aggregieren (unterstützt in Version 2018.2.3 und höher)", "en_GB::Actions in Aggregate (supported in version 2018.2.3 and later)", "zh_TW::彙總中的操作 (版本 2018.2.3 及更高版本中支援)", "ko_KR::총 작업 수(버전 2018.2.3 이상에서 지원됨)", "en_US::Actions in Aggregate (supported in version 2018.2.3 and later)", "ga_IE::3902-表|6430-表|Åçtıoฑs ıฑ Åggяégäté| (sűppoяtéď ıฑ véяsıoฑ 2018.2.3 äฑď łätéя)|", "es_ES::Acciones en agregado (admitido en la versión 2018.2.3 y posteriores)", "zh_CN::聚合中的操作 (版本 2018.2.3 及更高版本中支持)" ],
+    "minimumCompatibleSoftwareVersion" : {
+      "year" : 2018,
+      "quarterOfYear" : 2,
+      "versionString" : "2018.2.3",
+      "indexOfRelease" : 3
+    }
+  }, {
+    "id" : "node.v2018_2_3.SuperUnion",
+    "featureName" : "",
+    "firstSoftwareVersionSupportedIn" : {
+      "year" : 2018,
+      "quarterOfYear" : 2,
+      "versionString" : "2018.2.3",
+      "indexOfRelease" : 3
+    },
+    "notSupportedMessages" : [ "it_IT::Azioni in unificazione (supportato nelle versioni 2018.2.3 e successive)", "fr_CA::Actions dans l''union (pris en charge dans la version 2018.2.3 et versions ultérieures)", "sv_SE::Åtgärder i Förena (stöds i version 2018.2.3 och senare)", "pt_BR::Ações ao unir linhas (suportado na versão 2018.2.3 e posteriores)", "th_TH::การดำเนินการในการรวม (รองรับในเวอร์ชัน 2018.2.3 และใหม่กว่า)", "fr_FR::Actions dans l''union (pris en charge dans la version 2018.2.3 et versions ultérieures)", "ja_JP::ユニオン内のアクション (バージョン 2018.2.3 以降でサポートされています)", "de_DE::Aktionen in Vereinigen (unterstützt in Version 2018.2.3 und höher)", "en_GB::Actions in Union (supported in version 2018.2.3 and later)", "zh_TW::聯集中的操作 (版本 2018.2.3 及更高版本中支援)", "ko_KR::유니온 작업 수(버전 2018.2.3 이상에서 지원됨)", "en_US::Actions in Union (supported in version 2018.2.3 and later)", "ga_IE::3902-表|28622-表|Åçtıoฑs ıฑ Uฑıoฑ| (sűppoяtéď ıฑ véяsıoฑ 2018.2.3 äฑď łätéя)|", "es_ES::Acciones en unión de filas (admitido en la versión 2018.2.3 y posteriores)", "zh_CN::并集中的操作 (版本 2018.2.3 及更高版本中支持)" ],
+    "minimumCompatibleSoftwareVersion" : {
+      "year" : 2018,
+      "quarterOfYear" : 2,
+      "versionString" : "2018.2.3",
+      "indexOfRelease" : 3
+    }
+  }, {
+    "id" : "node.v2019_2_2.KeepOnlyColumns",
+    "featureName" : "",
+    "firstSoftwareVersionSupportedIn" : {
+      "year" : 2019,
+      "quarterOfYear" : 2,
+      "versionString" : "2019.2.2",
+      "indexOfRelease" : 2
+    },
+    "notSupportedMessages" : [ "it_IT::Mantieni solo i campi selezionati (supportato nelle versioni 2019.2.2 e successive)", "fr_CA::Conserver uniquement les champs sélectionnés (pris en charge dans la version 2019.2.2 et versions ultérieures)", "sv_SE::Behåll endast valda fält (stöds i version 2019.2.2 och senare)", "pt_BR::Manter somente campos selecionados (suportado na versão 2019.2.2 e posteriores)", "th_TH::เก็บเฉพาะช่องที่เลือก (รองรับในเวอร์ชัน 2019.2.2 และใหม่กว่า)", "fr_FR::Conserver uniquement les champs sélectionnés (pris en charge dans la version 2019.2.2 et versions ultérieures)", "ja_JP::選択フィールドのみを保持 (バージョン 2019.2.2 以降でサポートされています)", "de_DE::Nur ausgewählte Felder beibehalten (unterstützt in Version 2019.2.2 und höher)", "en_GB::Keep Only Selected Fields (supported in version 2019.2.2 and later)", "zh_TW::只保留選取的欄位 (版本 2019.2.2 及更高版本中支援)", "ko_KR::선택한 필드만 유지(버전 2019.2.2 이상에서 지원됨)", "en_US::Keep Only Selected Fields (supported in version 2019.2.2 and later)", "ga_IE::3902-表|3198-表|Kéép Õฑły Şéłéçtéď Fıéłďs| (sűppoяtéď ıฑ véяsıoฑ 2019.2.2 äฑď łätéя)|", "es_ES::Mantener solamente los campos seleccionados (admitido en la versión 2019.2.2 y posteriores)", "zh_CN::仅保留选定字段 (版本 2019.2.2 及更高版本中支持)" ],
+    "minimumCompatibleSoftwareVersion" : {
+      "year" : 2019,
+      "quarterOfYear" : 2,
+      "versionString" : "2019.2.2",
+      "indexOfRelease" : 2
+    }
+  }, {
+    "id" : "node.v2019_3_2.RichDiscreteValueFilter",
+    "featureName" : "",
+    "firstSoftwareVersionSupportedIn" : {
+      "year" : 2019,
+      "quarterOfYear" : 3,
+      "versionString" : "2019.3.2",
+      "indexOfRelease" : 2
+    },
+    "notSupportedMessages" : [ "it_IT::Filtro Valori selezionati (supportato nelle versioni 2019.3.2 e successive)", "fr_CA::Filtre Valeurs sélectionnées (pris en charge dans la version 2019.3.2 et versions ultérieures)", "sv_SE::Filter för valda värden (stöds i version 2019.3.2 och senare)", "pt_BR::Filtro Valores selecionados (suportado na versão 2019.3.2 e posteriores)", "th_TH::ตัวกรองค่าที่เลือก (รองรับในเวอร์ชัน 2019.3.2 และใหม่กว่า)", "fr_FR::Filtre Valeurs sélectionnées (pris en charge dans la version 2019.3.2 et versions ultérieures)", "ja_JP::[選択した値] フィルター (バージョン 2019.3.2 以降でサポートされています)", "de_DE::Filter für ausgewählte Werte (unterstützt in Version 2019.3.2 und höher)", "en_GB::Selected Values Filter (supported in version 2019.3.2 and later)", "zh_TW::選定值篩選條件 (版本 2019.3.2 及更高版本中支援)", "ko_KR::선택된 값 필터(버전 2019.3.2 이상에서 지원됨)", "en_US::Selected Values Filter (supported in version 2019.3.2 and later)", "ga_IE::3902-表|Selected Values Filter (sűppoяtéď ıฑ véяsıoฑ 2019.3.2 äฑď łätéя)|", "es_ES::Filtro de valores seleccionados (admitido en la versión 2019.3.2 y posteriores)", "zh_CN::选定值筛选器 (版本 2019.3.2 及更高版本中支持)" ],
+    "minimumCompatibleSoftwareVersion" : {
+      "year" : 2019,
+      "quarterOfYear" : 3,
+      "versionString" : "2019.3.2",
+      "indexOfRelease" : 2
+    }
+  } ]
+}
