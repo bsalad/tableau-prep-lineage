@@ -47,6 +47,95 @@ class TableauGraphQLClient:
         # GraphQL endpoint
         self.graphql_url = f"{self.server_url}/api/metadata/graphql"
 
+    def get_used_fields_for_workbook(self, workbook_luid: str) -> Dict[str, Any]:
+        """
+        Get only the fields actually used in sheets and dashboards for a workbook.
+        
+        This queries Sheet.datasourceFields which shows fields actively used in visualizations,
+        not all fields available in data sources.
+        
+        Args:
+            workbook_luid: LUID of the workbook
+            
+        Returns:
+            Dict containing workbook metadata with used fields per sheet
+        """
+        query = """
+        query UsedFieldsInWorkbook($luid: String!) {
+          workbooksConnection(filter: {luidWithin: [$luid]}) {
+            nodes {
+              id
+              luid
+              name
+              sheets {
+                id
+                name
+                luid
+                containedInDashboards {
+                  id
+                  name
+                }
+                datasourceFields {
+                  id
+                  name
+                  fullyQualifiedName
+                  datasource {
+                    id
+                    name
+                    __typename
+                  }
+                  upstreamColumns {
+                    id
+                    name
+                    remoteType
+                    table {
+                      id
+                      name
+                      __typename
+                      ... on DatabaseTable {
+                        schema
+                        database {
+                          id
+                          name
+                          connectionType
+                        }
+                      }
+                      ... on CustomSQLTable {
+                        name
+                      }
+                    }
+                  }
+                  upstreamTables {
+                    id
+                    name
+                    __typename
+                    ... on DatabaseTable {
+                      schema
+                      database {
+                        id
+                        name
+                        connectionType
+                      }
+                    }
+                  }
+                }
+              }
+              dashboards {
+                id
+                name
+                sheets {
+                  id
+                  name
+                }
+              }
+            }
+          }
+        }
+        """
+        
+        variables = {"luid": workbook_luid}
+        return self.execute_query(query, variables)
+
     def sign_in(self) -> bool:
         """
         Sign in to Tableau Server and get authentication token.
