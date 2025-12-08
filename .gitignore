@@ -49,6 +49,7 @@ dmypy.json
 # Environment
 .env
 .env.local
+.env.tableau
 *.env
 
 # OS
@@ -99,3 +100,7 @@ flow_from_server/
 # - d3_lineage_working.html (main visualization)
 # - lineage_data.json (processed data)
 # - partner_dashboards_projects_used_fields.csv (source data)
+
+# Analysis and mapping documentation
+FIELD_MAPPING_SUMMARY.md
+USED_FIELDS_ANALYSIS.md
