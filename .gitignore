@@ -64,5 +64,38 @@ cache/
 
 # Documentation
 site/
+
 # Scripts with credentials - do not commit
 scripts/
+
+# Intermediate/experimental visualization files
+d3_lineage_complete.html
+d3_lineage_dashboard.html
+d3_lineage_fixed.html
+d3_lineage_simple.html
+d3_lineage_standalone.html
+interactive_lineage_dashboard.html
+partner_projects_advanced.html
+project_no_lineage.html
+project_no_sankey.html
+advanced_lineage_dashboard.py
+create_d3_dashboard.py
+create_d3_dashboard_backup.py
+visualize_field_lineage.py
+*.bak
+
+# Intermediate data files
+dashboard_field_database_mapping.*
+partner_dashboards_field_lineage.json
+partner_dashboards_lineage.json
+partner_dashboards_projects_used_fields.json
+partner_dashboards_used_fields.*
+partner_projects_metadata.json
+partner_projects_workbooks_found.json
+lineage_viz.js
+flow_from_server/
+
+# Keep only these working files:
+# - d3_lineage_working.html (main visualization)
+# - lineage_data.json (processed data)
+# - partner_dashboards_projects_used_fields.csv (source data)
