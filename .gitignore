@@ -64,3 +64,5 @@ cache/
 
 # Documentation
 site/
+# Scripts with credentials - do not commit
+scripts/
